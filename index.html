@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Predictor Portal</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f0f2f5; padding: 40px; margin: 0; }
+        .card { max-width: 500px; background: white; margin: auto; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        h2 { text-align: center; color: #1a1a1a; margin-top: 0; }
+        .form-group { margin-bottom: 18px; }
+        label { display: block; font-weight: 600; margin-bottom: 6px; color: #444; }
+        input[type="number"], select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 15px; }
+        .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; background: #f8f9fa; padding: 12px; border-radius: 6px; border: 1px solid #e9ecef; }
+        .checkbox-item { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+        button { width: 100%; background: #0066cc; color: white; border: none; padding: 12px; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+        button:hover { background: #0052a3; }
+        #result { margin-top: 25px; text-align: center; font-size: 20px; font-weight: bold; color: #2e7d32; min-height: 30px; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Salary Estimator</h2>
+    
+    <div class="form-group">
+        <label for="experience">Years of Experience</label>
+        <input type="number" id="experience" step="0.5" min="0" placeholder="e.g. 3.5">
+    </div>
+
+    <div class="form-group">
+        <label for="education">Highest Education Level</label>
+        <select id="education">
+            <option value="Bachelor">Bachelor's Degree</option>
+            <option value="Master">Master's Degree</option>
+            <option value="PhD">PhD</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="job_role">Job Role</label>
+        <select id="job_role">
+            <option value="Developer">Developer</option>
+            <option value="Data Scientist">Data Scientist</option>
+            <option value="Manager">Manager</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="location">Location</label>
+        <select id="location">
+            <option value="Bangalore">Bangalore</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Delhi">Delhi</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Technical Skills</label>
+        <div class="skills-grid">
+            <div class="checkbox-item"><input type="checkbox" class="skill-check" value="Python"> Python</div>
+            <div class="checkbox-item"><input type="checkbox" class="skill-check" value="SQL"> SQL</div>
+            <div class="checkbox-item"><input type="checkbox" class="skill-check" value="Machine Learning"> Machine Learning</div>
+            <div class="checkbox-item"><input type="checkbox" class="skill-check" value="Java"> Java</div>
+            <div class="checkbox-item"><input type="checkbox" class="skill-check" value="Management"> Management</div>
+            <div class="checkbox-item"><input type="checkbox" class="skill-check" value="JavaScript"> JavaScript</div>
+        </div>
+    </div>
+
+    <button onclick="sendPredictionRequest()">Predict Salary</button>
+    <div id="result"></div>
+</div>
+
+<script>
+    async function sendPredictionRequest() {
+        const resultDiv = document.getElementById('result');
+        const experience = document.getElementById('experience').value;
+        
+        if(experience === "") {
+            resultDiv.style.color = "red";
+            resultDiv.innerText = "Please enter your experience.";
+            return;
+        }
+
+        const checkedSkills = [];
+        document.querySelectorAll('.skill-check:checked').forEach(checkbox => {
+            checkedSkills.push(checkbox.value);
+        });
+
+        const payload = {
+            experience: experience,
+            education: document.getElementById('education').value,
+            job_role: document.getElementById('job_role').value,
+            location: document.getElementById('location').value,
+            skills: checkedSkills
+        };
+
+        resultDiv.style.color = "#0066cc";
+        resultDiv.innerText = "Calculating dynamic estimation...";
+
+        try {
+            const response = await fetch('/predict', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+            const output = await response.json();
+            
+            if(output.predicted_salary) {
+                resultDiv.style.color = "#2e7d32";
+                resultDiv.innerText = `Estimated Salary: ₹${output.predicted_salary.toLocaleString('en-IN')}/year`;
+            } else {
+                resultDiv.style.color = "red";
+                resultDiv.innerText = "Error calculating prediction.";
+            }
+        } catch (error) {
+            resultDiv.style.color = "red";
+            resultDiv.innerText = "Failed to reach backend app.";
+        }
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+Experience,Education,JobRole,Location,Skills,Salary
+1.5,Bachelor,Developer,Mumbai,Python|SQL,600000
+3.0,Master,Data Scientist,Bangalore,Python|Machine Learning|SQL,1200000
+5.0,Bachelor,Manager,Delhi,Management|JavaScript,1500000
+2.2,PhD,Data Scientist,Bangalore,Python|Machine Learning,1400000
+7.0,Master,Developer,Mumbai,Java|SQL,1800000
+0.5,Bachelor,Developer,Delhi,JavaScript,400000
+4.0,Bachelor,Data Scientist,Mumbai,Python|SQL,1100000
+6.0,Master,Manager,Bangalore,Management,2000000
+2.0,Master,Developer,Delhi,Python,750000
+10.0,PhD,Manager,Mumbai,Management,3000000
+1.2,Bachelor,Developer,Bangalore,Python|JavaScript,650000
+2.5,Master,Developer,Mumbai,Java|SQL,900000
+4.5,PhD,Data Scientist,Delhi,Python|Machine Learning|SQL,1650000
+8.0,Bachelor,Manager,Bangalore,Management,2200000
+0.8,Bachelor,Data Scientist,Mumbai,Python,550000
+3.2,Master,Data Scientist,Bangalore,Machine Learning|SQL,1300000
+5.5,Bachelor,Developer,Delhi,Java|JavaScript,1150000
+6.8,PhD,Manager,Mumbai,Management,2500000
+1.8,Master,Developer,Bangalore,Python|SQL,800000
+9.0,Master,Manager,Delhi,Management,2400000
+2.1,Bachelor,Developer,Mumbai,JavaScript|SQL,680000
+3.6,PhD,Data Scientist,Bangalore,Python|Machine Learning,1550000
+4.8,Master,Developer,Delhi,Java|SQL,1200000
+7.5,Bachelor,Manager,Mumbai,Management,2100000
+0.9,Master,Data Scientist,Bangalore,Python|SQL,700000
+3.0,Bachelor,Developer,Mumbai,Python|JavaScript,850000
+5.2,PhD,Developer,Delhi,Java|SQL|JavaScript,1450000
+6.0,Bachelor,Data Scientist,Bangalore,Python|Machine Learning|SQL,1700000
+2.7,Master,Manager,Mumbai,Management,1400000
+11.0,PhD,Manager,Delhi,Management,3200000
+1.4,Bachelor,Developer,Delhi,JavaScript,500000
+2.9,Master,Data Scientist,Mumbai,Python|Machine Learning,1180000
+4.2,Bachelor,Developer,Bangalore,Python|SQL,1050000
+8.5,PhD,Manager,Bangalore,Management,2700000
+0.6,Bachelor,Developer,Mumbai,JavaScript,450000
+3.5,Master,Developer,Delhi,Java|SQL,1000000
+5.0,PhD,Data Scientist,Mumbai,Python|Machine Learning|SQL,1850000
+7.2,Master,Manager,Bangalore,Management,2350000
+2.3,Bachelor,Data Scientist,Delhi,Python,800000
+9.5,Bachelor,Manager,Mumbai,Management,2600000
+1.7,Master,Developer,Mumbai,Python|JavaScript,780000
+3.1,PhD,Developer,Bangalore,Java|SQL,1250000
+4.7,Bachelor,Data Scientist,Delhi,Python|Machine Learning,1350000
+6.5,Master,Developer,Bangalore,JavaScript|SQL,1600000
+1.0,Bachelor,Data Scientist,Mumbai,Python,600000
+3.8,Master,Manager,Delhi,Management,1650000
+5.8,PhD,Developer,Mumbai,Java|JavaScript,1700000
+8.2,Bachelor,Data Scientist,Bangalore,Python|Machine Learning|SQL,2400000
+2.4,Master,Developer,Delhi,Python|SQL,880000
+10.5,PhD,Manager,Bangalore,Management,3100000
+1.1,Bachelor,Developer,Mumbai,JavaScript,550000
+2.8,Master,Data Scientist,Delhi,Python|Machine Learning,1100000
+4.0,PhD,Developer,Bangalore,Java|SQL,1400000
+7.8,Bachelor,Manager,Delhi,Management,2050000
+0.7,Bachelor,Data Scientist,Bangalore,Python,620000
+3.4,Master,Developer,Mumbai,Python|SQL,1020000
+5.4,PhD,Manager,Delhi,Management,1900000
+6.2,Master,Data Scientist,Mumbai,Python|Machine Learning|SQL,1950000
+1.9,Bachelor,Developer,Bangalore,JavaScript|SQL,720000
+8.8,Master,Manager,Mumbai,Management,2550000
+2.6,PhD,Developer,Mumbai,Java|SQL,1150000
+3.3,Bachelor,Data Scientist,Bangalore,Python|Machine Learning,1250000
+4.9,Master,Developer,Delhi,JavaScript|Python,1220000
+6.7,PhD,Manager,Bangalore,Management,2450000
+1.3,Master,Data Scientist,Delhi,Python,790000
+3.9,Bachelor,Developer,Mumbai,Java|SQL,1080000
+5.1,Master,Data Scientist,Bangalore,Python|Machine Learning|SQL,1600000
+7.0,PhD,Developer,Delhi,Java|JavaScript,1750000
+2.0,Bachelor,Manager,Mumbai,Management,1100000
+12.0,Master,Manager,Bangalore,Management,3400000
+1.6,Bachelor,Developer,Bangalore,Python|SQL,740000
+2.7,PhD,Data Scientist,Mumbai,Python|Machine Learning,1320000
+4.4,Master,Developer,Mumbai,Java|SQL,1190000
+8.0,PhD,Manager,Delhi,Management,2650000
+0.4,Bachelor,Developer,Delhi,JavaScript,380000
+3.7,Master,Data Scientist,Bangalore,Python|Machine Learning|SQL,1480000
+5.6,Bachelor,Developer,Mumbai,JavaScript|SQL,1300000
+6.9,Master,Manager,Delhi,Management,2250000
+2.2,Master,Developer,Bangalore,Python,830000
+9.2,PhD,Manager,Bangalore,Management,2950000
+1.8,Bachelor,Data Scientist,Delhi,Python|SQL,820000
+3.0,PhD,Developer,Mumbai,Java|SQL,1200000
+4.6,Master,Data Scientist,Bangalore,Python|Machine Learning,1500000
+7.4,Bachelor,Developer,Bangalore,JavaScript|SQL,1850000
+1.1,Master,Developer,Mumbai,Python,710000
+4.1,Bachelor,Manager,Mumbai,Management,1380000
+5.9,PhD,Data Scientist,Delhi,Python|Machine Learning|SQL,2000000
+8.4,Master,Data Scientist,Bangalore,Python|Machine Learning|SQL,2500000
+2.5,Bachelor,Developer,Delhi,JavaScript,730000
+10.0,Master,Manager,Delhi,Management,2800000
+1.3,Bachelor,Developer,Mumbai,SQL,590000
+2.9,PhD,Data Scientist,Bangalore,Python|Machine Learning,1420000
+4.3,Master,Developer,Delhi,Java|SQL,1120000
+8.7,Bachelor,Manager,Bangalore,Management,2300000
+0.8,Master,Data Scientist,Mumbai,Python,670000
+3.5,PhD,Data Scientist,Bangalore,Machine Learning|SQL,1490000
+5.3,Bachelor,Developer,Delhi,Java|JavaScript,1100000
+6.6,Master,Manager,Mumbai,Management,2150000
+2.1,PhD,Developer,Bangalore,Python|SQL,980000
+9.6,Master,Manager,Delhi,Management,2480000
